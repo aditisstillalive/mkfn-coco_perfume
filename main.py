@@ -30,8 +30,8 @@ FORMULA = [
     ("base", "vetiver", "vetiver", 2),
     ("base", "vanilla absolute", "vanilla", 3),
     ("base", "white musk fragrance oil", "musk", 5),
-    ("heart", "rose absolute 10% in jojoba", "rose", 5),
-    ("heart", "jasmine sambac absolute 10% in jojoba", "jasmine", 3),
+    ("heart", "rose absolute 10% in alcohol", "rose", 5),
+    ("heart", "jasmine sambac absolute 10% in alcohol", "jasmine", 3),
     ("heart", "lychee fragrance oil", "lychee", 3),
     ("top", "bergamot FCF (bergapten-free)", "bergamot", 7),
     ("top", "sweet orange", "orange", 6),
@@ -39,7 +39,7 @@ FORMULA = [
 
 # Eight angles for the blend's own idea; one is used.
 ANGLES = [
-    "Orange and patchouli get equal drops: a bright lid on a dark floor, the tension at the scent's core.",
+    "equal orange and patchouli, a bright lid on a dark floor.",
     "Lychee goes in with the rose so the heart reads juicy, not powdery.",
     "Build it bottom-up, base first, so you can smell it change at each step.",
     "A noon version: more bergamot than orange, for a drier, crisper open.",
@@ -62,14 +62,14 @@ def render():
     return "\n".join([
         "Noon Mademoiselle: a 10 ml spray inspired by Coco Mademoiselle's public notes, not a copy.",
         f"You need: 10 ml glass spray bottle, {ALCOHOL_ML} ml perfumer's alcohol or 95% grain alcohol "
-        "(about 1 1/2 tsp), skin-safe oils. Count drops straight into the bottle:",
+        "(about 1 1/2 tsp), alcohol-soluble oils. Count drops straight into the bottle:",
         f"1. Base: {line('base')}.",
         f"2. Heart: {line('heart')}.",
         f"3. Top: {line('top')}.",
         "4. Add the alcohol, cap, shake 30 seconds.",
         "5. Rest overnight in a dark cupboard, shake, spray.",
-        f"{total} drops in {BOTTLE_ML} ml is about {pct}%, eau de parfum strength. "
-        "Patch-test on your inner arm; keep off eyes.",
+        f"{total} drops in {BOTTLE_ML} ml: ~{pct}% total oil (a lighter EdP; the florals are 10% dilutions). "
+        "Patch-test on your inner arm; keep away from eyes.",
         "The idea: " + ANGLES[ANGLE],
     ])
 
