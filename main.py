@@ -28,7 +28,7 @@ ALCOHOL_ML = 8
 FORMULA = [
     ("base", "patchouli", "patchouli", 6),
     ("base", "vetiver", "vetiver", 2),
-    ("base", "vanilla CO2 extract", "vanilla", 3),
+    ("base", "vanilla absolute", "vanilla", 3),
     ("base", "white musk fragrance oil", "musk", 5),
     ("heart", "rose absolute 10% in jojoba", "rose", 5),
     ("heart", "jasmine sambac absolute 10% in jojoba", "jasmine", 3),
@@ -60,16 +60,16 @@ def render():
     pct = round(100 * total * DROP_ML / BOTTLE_ML)
     line = lambda tier: ", ".join(f"{name} {n}" for name, n in drops(tier))
     return "\n".join([
-        "Noon Mademoiselle: a 10 ml spray inspired by Coco Mademoiselle's public notes, not its formula.",
-        f"You need: 10 ml glass spray bottle, {ALCOHOL_ML} ml perfumer's alcohol (or 95% grain alcohol), "
-        "skin-safe oils, drops counted from their droppers.",
+        "Noon Mademoiselle: a 10 ml spray inspired by Coco Mademoiselle's public notes, not a copy.",
+        f"You need: 10 ml glass spray bottle, {ALCOHOL_ML} ml perfumer's alcohol or 95% grain alcohol "
+        "(about 1 1/2 tsp), skin-safe oils. Count drops straight into the bottle:",
         f"1. Base: {line('base')}.",
         f"2. Heart: {line('heart')}.",
         f"3. Top: {line('top')}.",
         "4. Add the alcohol, cap, shake 30 seconds.",
-        "5. Rest 24 hours in a dark cupboard, shake, spray.",
+        "5. Rest overnight in a dark cupboard, shake, spray.",
         f"{total} drops in {BOTTLE_ML} ml is about {pct}%, eau de parfum strength. "
-        "Patch-test on your inner arm first; keep off eyes.",
+        "Patch-test on your inner arm; keep off eyes.",
         "The idea: " + ANGLES[ANGLE],
     ])
 
